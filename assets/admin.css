@@ -1,0 +1,258 @@
+/**
+ * The rule builder.
+ *
+ * WordPress admin already styles buttons, inputs and tables, so this file only
+ * adds the layout the builder needs: one card per rule, three columns of
+ * conditions, and a summary that stays readable when the card is collapsed in
+ * a narrow window.
+ */
+
+.wcsr-wrap {
+    max-width: 1180px;
+}
+
+.wcsr-lede {
+    max-width: 820px;
+    color: #50575e;
+    font-size: 13px;
+}
+
+.wcsr-rules {
+    margin: 18px 0 0;
+}
+
+.wcsr-rule {
+    background: #fff;
+    border: 1px solid #dcdcde;
+    border-radius: 6px;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+    margin-bottom: 12px;
+}
+
+.wcsr-rule-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    background: #fafafa;
+    border-bottom: 1px solid #f0f0f1;
+    border-radius: 6px 6px 0 0;
+}
+
+.wcsr-handle {
+    color: #8c8f94;
+    cursor: move;
+}
+
+.wcsr-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 12px;
+    color: #50575e;
+    white-space: nowrap;
+}
+
+.wcsr-name {
+    flex: 1 1 auto;
+    min-width: 0;
+    border: 1px solid transparent;
+    background: transparent;
+    padding: 4px 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #1d2327;
+    border-radius: 4px;
+}
+
+.wcsr-name:hover,
+.wcsr-name:focus {
+    border-color: #8c8f94;
+    background: #fff;
+    box-shadow: none;
+}
+
+.wcsr-badge {
+    flex: 0 0 auto;
+    background: #f0f6fc;
+    border: 1px solid #c5d9ed;
+    color: #0a4b78;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.wcsr-remove {
+    color: #b32d2e;
+}
+
+.wcsr-rule-body {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px 20px;
+    padding: 14px 16px 18px;
+}
+
+.wcsr-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 0;
+}
+
+.wcsr-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #646970;
+}
+
+.wcsr-range {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.wcsr-range input,
+.wcsr-range select {
+    min-width: 0;
+    width: 100%;
+}
+
+.wcsr-range > span {
+    color: #8c8f94;
+    font-size: 12px;
+}
+
+.wcsr-picker summary {
+    cursor: pointer;
+    border: 1px solid #8c8f94;
+    border-radius: 4px;
+    padding: 3px 8px;
+    background: #fff;
+    font-size: 13px;
+    color: #1d2327;
+}
+
+.wcsr-picker[open] summary {
+    border-color: #2271b1;
+    box-shadow: 0 0 0 1px #2271b1;
+}
+
+.wcsr-picker-body {
+    max-height: 170px;
+    overflow: auto;
+    margin-top: 4px;
+    padding: 8px 10px;
+    border: 1px solid #dcdcde;
+    border-radius: 4px;
+    background: #fff;
+    font-size: 12px;
+}
+
+.wcsr-picker-body label {
+    display: block;
+    margin: 0 0 4px;
+    line-height: 1.5;
+}
+
+.wcsr-mode {
+    font-size: 12px;
+}
+
+.wcsr-charge .wcsr-range input {
+    max-width: 110px;
+}
+
+.wcsr-empty {
+    padding: 18px;
+    border: 1px dashed #c3c4c7;
+    border-radius: 6px;
+    background: #fff;
+    color: #50575e;
+    margin: 0 0 12px;
+}
+
+.wcsr-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.wcsr-divider {
+    margin: 28px 0 18px;
+    border: 0;
+    border-top: 1px solid #dcdcde;
+}
+
+.wcsr-tester-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.wcsr-tester-grid label {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.wcsr-tester-grid label > span {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #646970;
+}
+
+.wcsr-tester-grid input[type="number"] {
+    width: 120px;
+}
+
+.wcsr-verdict {
+    margin: 16px 0;
+    padding: 10px 14px;
+    background: #fff;
+    border-left: 4px solid #2271b1;
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+    font-size: 13px;
+}
+
+.wcsr-trace td {
+    vertical-align: top;
+    font-size: 13px;
+}
+
+.wcsr-trace .wcsr-match td {
+    background: #f0f6fc;
+}
+
+.wcsr-yes {
+    color: #007017;
+    font-weight: 600;
+}
+
+.wcsr-no {
+    color: #646970;
+}
+
+@media screen and (max-width: 1100px) {
+    .wcsr-rule-body {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 782px) {
+    .wcsr-rule-body {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .wcsr-rule-head {
+        flex-wrap: wrap;
+    }
+}
